@@ -18,7 +18,8 @@ I make low-poly 3D game assets and small games, and I give a good chunk of them 
 
 ### Small projects
 
-- [blocky-pets-godot-starter](https://github.com/Vuena/blocky-pets-godot-starter): a tiny third-person pet sandbox for Godot 4 that uses the free characters and animals.
+- [godot-pet-simulator-template](https://github.com/Vuena/godot-pet-simulator-template): a free Godot 4 pet simulator template. Pets follow you, get hungry and lonely; fill the bowl and pat them.
+- [godot-supermarket-simulator-template](https://github.com/Vuena/godot-supermarket-simulator-template): a free first-person Godot 4 supermarket template. Stock shelves, serve customers, scan at the till.
 - [fuel-shift](https://github.com/Vuena/fuel-shift): a tiny gas station sim built with three.js for GitHub Game Off 2026.
 
 ### How my assets are made, honestly
